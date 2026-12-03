@@ -22,7 +22,7 @@
 
 ## Stack
 
-Node.js · Express · Cheerio · Puppeteer (rendering + PDF) · Gemini / Groq / Ollama / Claude APIs · vanilla JS front end · Mammoth & pdf-parse for CV import
+Node.js · Express · Cheerio · Puppeteer (rendering + PDF) · Gemini / Groq / Ollama / Claude APIs · React 19 + TypeScript front end (Vite) · Mammoth & pdf-parse for CV import
 
 ```
 src/
@@ -32,7 +32,7 @@ src/
   ai.js            provider chain with throttling and fallback
   extract.js       JSON-LD + generic job-page and listing extraction
   sources/         13 job sources (HTML boards and public APIs)
-public/            single-page UI
+client/            React single-page UI (built to dist/web on `npm start`)
 test/run.js        offline end-to-end tests (fake LLM server)
 ```
 

@@ -15,7 +15,7 @@ const upload = multer({ limits: { fileSize: 15 * 1024 * 1024 } });
 const PORT = +process.env.PORT || 4321;
 
 app.use(express.json({ limit: '10mb' }));
-app.use(express.static(path.join(__dirname, '..', 'public')));
+app.use(express.static(path.join(__dirname, '..', 'dist', 'web')));
 app.use('/cv-files', express.static(CV_DIR));
 
 const wrap = fn => async (req, res) => {
