@@ -84,3 +84,33 @@ button:disabled { opacity: .55; cursor: default; }
 .empty { text-align: center; padding: 50px; color: var(--muted); }
 .cvrow { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
 .app-root { display: flex; min-height: 100vh; width: 100%; }
+
+/* ---------- premium sloj ---------- */
+:root { --bg: #f4f5fa; --line: #e4e6f0; --accent: #4f5bff; --accent-2: #eceeff; --radius: 18px; }
+body { font-family: 'Plus Jakarta Sans Variable', -apple-system, "Segoe UI", sans-serif; -webkit-font-smoothing: antialiased; }
+.sidebar { width: 236px; padding: 22px 14px; color: #c3c7de;
+  background: radial-gradient(120% 40% at 0% 0%, rgba(79,91,255,.45), transparent 60%), radial-gradient(100% 30% at 100% 100%, rgba(180,90,255,.25), transparent 60%), #0e1024; }
+.brand { font-size: 19px; letter-spacing: -.02em; }
+.logo { color: #8f98ff; }
+nav button { border-radius: 12px; padding: 10px 14px; font-weight: 600; }
+nav button:hover { background: rgba(255,255,255,.06); }
+nav button.active { background: rgba(143,152,255,.18); box-shadow: inset 0 0 0 1px rgba(143,152,255,.35); color: #fff; }
+.ai-status { border-radius: 14px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.08); }
+main { padding: 34px 40px 64px; }
+h1 { font-size: 28px; font-weight: 800; letter-spacing: -.03em; }
+.card, .job, .cvrow { border-radius: var(--radius); box-shadow: 0 1px 0 rgba(14,16,36,.03), 0 18px 40px -28px rgba(14,16,36,.3); }
+.job { padding: 16px 18px; transition: transform .15s; }
+.job:hover { transform: translateY(-2px); }
+.score { border-radius: 14px; }
+.s-good { background: linear-gradient(135deg, #22c37a, #128a55); }
+.s-mid { background: linear-gradient(135deg, #f3a73b, #d97706); }
+button { border-radius: 999px; font-weight: 600; }
+button.primary { background: linear-gradient(135deg, #6470ff, #3b44d6); border: 0; box-shadow: 0 10px 22px -12px rgba(59,68,214,.8); }
+input, select, textarea { border-radius: 12px; border-color: var(--line); background: #fafbff; }
+input:focus, select:focus, textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 4px rgba(79,91,255,.14); }
+.tag { font-weight: 600; }
+.hunt-box { border-radius: var(--radius); background: radial-gradient(80% 120% at 100% 0%, rgba(79,91,255,.4), transparent 60%), #0e1024; }
+.modal-body { border-radius: 22px; }
+.toast { border-radius: 14px; }
+.repeat { border-radius: 14px; }
+@media (prefers-reduced-motion: reduce) { .job { transition: none; } }
